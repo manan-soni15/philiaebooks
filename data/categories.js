@@ -30,8 +30,8 @@ export const categories = [
     tone: "charcoal",
   },
   {
-    slug: "kids-coloring",
-    name: "Kids & Coloring",
+    slug: "Kids-Activities",
+    name: "Kids & Activities",
     description: "Creativity, fun, and learning for younger minds.",
     intro:
       "Printable and screen-friendly books that give younger minds something to make, color, and enjoy.",

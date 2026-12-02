@@ -5,7 +5,7 @@ import ShopCatalog from "@/components/ShopCatalog";
 export const metadata = {
   title: "Shop All Ebooks",
   description:
-    "Browse every Philia ebook: lifestyle, food and home, money and careers, kids and coloring, learning and more.",
+    "Browse every Philia ebook: lifestyle, food and home, money and careers, Kids and Activities, learning and more.",
   alternates: { canonical: "/shop" },
   openGraph: { title: "Shop All Ebooks | Philia Ebooks", url: "/shop" },
 };

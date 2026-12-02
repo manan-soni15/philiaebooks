@@ -6,7 +6,6 @@ import { site } from "@/data/site";
 const exploreLinks = [
   { href: "/", label: "Home" },
   { href: "/shop", label: "Shop All" },
-  { href: "/shop?status=coming-soon", label: "New Releases" },
   { href: "/about", label: "About" },
 ];
 const helpLinks = [
