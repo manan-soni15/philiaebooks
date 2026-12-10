@@ -6,6 +6,7 @@ import BookCover from "@/components/BookCover";
 import Button from "@/components/Button";
 import EbookGrid from "@/components/EbookGrid";
 import { books } from "@/data/books";
+import ChildrenDrawMetaPixel from "@/components/ChildrenDrawMetaPixel";
 import { formatPrice, getBook, getCategory, getRelatedBooks, isPublished } from "@/lib/utils";
 
 export function generateStaticParams() {
@@ -50,7 +51,9 @@ async function EbookPageContent({ params }) {
   const related = getRelatedBooks(book, 3);
 
   return (
-    <div className="mx-auto max-w-7xl px-5 py-10 sm:px-8 md:py-16">
+    <>
+      {slug === "children-draw-the-same-thing" && <ChildrenDrawMetaPixel />}
+      <div className="mx-auto max-w-7xl px-5 py-10 sm:px-8 md:py-16">
       <nav aria-label="Breadcrumb" className="text-sm text-ink-soft">
         <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
           <li>
@@ -166,6 +169,7 @@ async function EbookPageContent({ params }) {
           </div>
         </section>
       )}
-    </div>
+      </div>
+    </>
   );
 }
